@@ -1,20 +1,8 @@
 {
-  "timestamp": "2026-12-30T02:19:28.818714",
+  "timestamp": "2026-12-30T09:32:09.704265",
   "total_ips": 12,
-  "top_countries": {
-    "United States": 4,
-    "Vietnam": 1,
-    "The Netherlands": 1,
-    "South Korea": 1,
-    "India": 1
-  },
-  "top_isps": {
-    "DigitalOcean, LLC": 4,
-    "Performive LLC": 3,
-    "Phong Thuy media joint stock company": 1,
-    "Korea Telecom": 1,
-    "Global Connectivity Solutions LLP": 1
-  },
-  "unique_countries": 9,
-  "unique_isps": 7
+  "top_countries": {},
+  "top_isps": {},
+  "unique_countries": 0,
+  "unique_isps": 0
 }
